@@ -328,7 +328,9 @@ export class AgentInterceptorService extends Service implements Interceptor {
       try {
         const proxyInfo = JSON.parse(persistedProxyInfo)
         this.proxyInfo.value = proxyInfo
-      } catch (e) {}
+      } catch (e) {
+        console.error("Failed to parse persisted proxy info:", e)
+      }
     }
 
     // Load SSL Validation

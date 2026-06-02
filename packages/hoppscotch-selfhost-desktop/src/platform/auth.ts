@@ -81,6 +81,7 @@ async function getInitialUserDetails() {
 
     return res.data
   } catch (error) {
+    console.error("Failed to get initial user details:", error)
     let res = {
       error: "auth/cookies_not_found",
     }
@@ -182,6 +183,7 @@ async function refreshToken() {
 
     return isSuccessful
   } catch (err) {
+    console.error("Failed to refresh auth token:", err)
     return false
   }
 }
@@ -422,6 +424,7 @@ export const def: AuthPlatformDef = {
       // axios automatically throws on error status codes, so if we reach here, it was successful
       return !!response.data.isValid
     } catch (error) {
+      console.error("Failed to verify auth tokens:", error)
       return false
     }
   },

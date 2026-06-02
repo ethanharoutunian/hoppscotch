@@ -243,7 +243,7 @@ export const auth = {
       const res = await authQuery.getFirstTimeInfraSetupStatus();
       return res.data?.value === 'true';
     } catch (err) {
-      // Setup is not done
+      console.error('Failed to fetch infra setup status:', err);
       return true;
     }
   },

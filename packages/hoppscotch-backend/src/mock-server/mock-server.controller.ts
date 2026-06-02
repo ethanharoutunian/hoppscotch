@@ -87,7 +87,6 @@ export class MockServerController {
         try {
           const headers = JSON.parse(mockResponse.headers);
           Object.keys(headers).forEach((key) => {
-            console.log('Setting header:', key, headers[key]);
             res.setHeader(key, headers[key]);
           });
         } catch (error) {

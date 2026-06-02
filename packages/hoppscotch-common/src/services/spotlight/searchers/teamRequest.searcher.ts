@@ -130,7 +130,9 @@ export class TeamsSpotlightSearcherService
         (query) => {
           if (this.workspaceService.currentWorkspace.value.type === "team") {
             const teamID = this.workspaceService.currentWorkspace.value.teamID
-            debouncedSearch(query, teamID)?.catch(() => {})
+            debouncedSearch(query, teamID)?.catch((e) => {
+              console.error("Team search failed:", e)
+            })
             const searchResults = minisearch.search(query).slice(0, 10)
             results.value = searchResults.map((result) => ({
               id: result.id,

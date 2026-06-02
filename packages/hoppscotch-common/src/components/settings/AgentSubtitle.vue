@@ -127,6 +127,8 @@ const register = async () => {
     toast.success(t("settings.agent_registration_successful"))
     store.registrationOTP.value = ""
   } catch (e) {
+    console.error("Agent registration verification failed:", e)
+    toast.error(t("settings.agent_registration_failed"))
   } finally {
     store.isRegistering.value = false
   }
@@ -146,7 +148,9 @@ const updateMaskedAuthKey = async () => {
   try {
     const registration = await store.fetchRegistrationInfo()
     store.maskedAuthKey.value = registration.auth_key_hash
-  } catch (e) {}
+  } catch (e) {
+    console.error("Failed to fetch agent registration info:", e)
+  }
 }
 
 onMounted(async () => {
