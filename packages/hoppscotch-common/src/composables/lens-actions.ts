@@ -117,13 +117,12 @@ export function usePreview(
       previewFrame.value.srcdoc = previewDocument.documentElement.outerHTML
       previewFrame.value.setAttribute("data-previewing-url", url.value)
 
-      // Enable sandboxing for the iframe but this can have security implications
-      // https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe#attr-sandbox
-      // https://stackoverflow.com/a/30785417
-      // previewFrame.value.setAttribute(
-      //   "sandbox",
-      //   "allow-scripts allow-same-origin"
-      // )
+      // Enable sandboxing for the iframe to prevent untrusted response
+      // content from accessing the parent page's DOM, cookies, or storage.
+      // allow-scripts: lets CSS/JS inside the preview render correctly.
+      // allow-same-origin is intentionally omitted so the sandboxed frame
+      // cannot reach the parent's origin context.
+      previewFrame.value.setAttribute("sandbox", "allow-scripts")
     }
   }
 
