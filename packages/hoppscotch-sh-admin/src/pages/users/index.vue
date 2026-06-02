@@ -279,7 +279,7 @@ import {
 } from '~/helpers/backend/graphql';
 import { getCompiledErrorMessage } from '~/helpers/errors';
 import { handleUserDeletion } from '~/helpers/userManagement';
-import { copyToClipboard } from '~/helpers/utils/clipboard';
+import { copyToClipboard } from '@hoppscotch/data';
 import IconCheck from '~icons/lucide/check';
 import IconLeft from '~icons/lucide/chevron-left';
 import IconRight from '~icons/lucide/chevron-right';

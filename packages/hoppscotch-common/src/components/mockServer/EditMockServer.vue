@@ -162,7 +162,7 @@ import * as TE from "fp-ts/TaskEither"
 import { ref, watch } from "vue"
 import { useToast } from "~/composables/toast"
 import { updateMockServer as updateMockServerMutation } from "~/helpers/backend/mutations/MockServer"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import type { MockServer } from "~/newstore/mockServers"
 import { updateMockServer as updateMockServerInStore } from "~/newstore/mockServers"
 

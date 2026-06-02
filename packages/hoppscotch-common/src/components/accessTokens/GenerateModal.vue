@@ -136,8 +136,8 @@ import { useToast } from "@composables/toast"
 import { refAutoReset } from "@vueuse/core"
 import { VNodeRef, computed, ref } from "vue"
 
-import { copyToClipboard } from "~/helpers/utils/clipboard"
-import { shortDateTime } from "~/helpers/utils/date"
+import { copyToClipboard } from "@hoppscotch/data"
+import { shortDateTime } from "@hoppscotch/data"
 
 import IconCheck from "~icons/lucide/check"
 import IconCircle from "~icons/lucide/circle"

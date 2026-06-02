@@ -13,7 +13,7 @@ import {
 } from "~/helpers/backend/graphql"
 
 import { useGQLQuery } from "~/composables/graphql"
-import { Email } from "~/helpers/backend/types/Email"
+import { Email } from "@hoppscotch/data"
 import { TeamName } from "~/helpers/backend/types/TeamName"
 import {
   AcceptTeamInvitationMutation,

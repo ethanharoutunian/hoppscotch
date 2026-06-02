@@ -87,7 +87,7 @@ import { computed } from 'vue';
 import { useI18n } from '~/composables/i18n';
 
 import { InfraTokensQuery } from '~/helpers/backend/graphql';
-import { shortDateTime } from '~/helpers/utils/date';
+import { shortDateTime } from '@hoppscotch/data';
 
 const t = useI18n();
 

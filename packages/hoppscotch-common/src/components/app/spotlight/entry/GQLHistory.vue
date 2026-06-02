@@ -17,7 +17,7 @@
 
 <script setup lang="ts">
 import { computed } from "vue"
-import { shortDateTime } from "~/helpers/utils/date"
+import { shortDateTime } from "@hoppscotch/data"
 import { GQLHistoryEntry } from "~/newstore/history"
 
 const props = defineProps<{

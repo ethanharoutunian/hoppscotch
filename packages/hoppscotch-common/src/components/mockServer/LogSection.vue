@@ -51,7 +51,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue"
 import { useI18n } from "@composables/i18n"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { refAutoReset } from "@vueuse/core"
 import IconCopy from "~icons/lucide/copy"
 import IconCheck from "~icons/lucide/check"

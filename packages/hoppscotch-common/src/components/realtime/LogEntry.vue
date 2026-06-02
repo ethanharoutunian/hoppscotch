@@ -213,7 +213,7 @@ import { ref, computed, reactive, watch, markRaw, PropType } from "vue"
 import { refAutoReset, useTimeAgo } from "@vueuse/core"
 import { LogEntryData } from "./Log.vue"
 import { useI18n } from "@composables/i18n"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { isJSON } from "~/helpers/functional/json"
 import { useCopyResponse, useDownloadResponse } from "@composables/lens-actions"
 import { useCodemirror } from "@composables/codemirror"
@@ -223,7 +223,7 @@ import {
   convertIndexToLineCh,
   convertLineChToIndex,
 } from "~/helpers/editor/utils"
-import { shortDateTime } from "~/helpers/utils/date"
+import { shortDateTime } from "@hoppscotch/data"
 
 const t = useI18n()
 

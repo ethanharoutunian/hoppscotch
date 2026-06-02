@@ -34,7 +34,7 @@ import {
   getStatusCodePhrase,
   getStatusAndCode,
   isValidStatusCode,
-} from "~/helpers/utils/statusCodes"
+} from "@hoppscotch/data"
 import { HoppRESTRequestResponse } from "@hoppscotch/data"
 import { useVModel } from "@vueuse/core"
 

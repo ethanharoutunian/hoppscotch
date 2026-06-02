@@ -92,7 +92,7 @@ import { ref } from 'vue';
 import { useI18n } from '~/composables/i18n';
 import { useToast } from '~/composables/toast';
 import { usePagedQuery } from '~/composables/usePagedQuery';
-import { copyToClipboard } from '~/helpers/utils/clipboard';
+import { copyToClipboard } from '@hoppscotch/data';
 import IconCheck from '~icons/lucide/check';
 import IconCopy from '~icons/lucide/copy';
 import IconExternalLink from '~icons/lucide/external-link';

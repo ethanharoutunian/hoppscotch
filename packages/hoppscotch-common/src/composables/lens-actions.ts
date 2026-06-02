@@ -1,5 +1,5 @@
 import { HoppRESTResponse } from "@helpers/types/HoppRESTResponse"
-import { copyToClipboard } from "@helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { refAutoReset } from "@vueuse/core"
 import { computed, ComputedRef, ref, Ref, watch } from "vue"
 

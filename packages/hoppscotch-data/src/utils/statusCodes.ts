@@ -99,3 +99,31 @@ export function getStatusCodeReasonPhrase(
 
   return StatusCodes[code] ?? "Unknown"
 }
+
+export const getFullStatusCodePhrase = () => {
+  return Object.keys(StatusCodes).map((code) => {
+    return `${code} • ${StatusCodes[Number(code)]}`
+  })
+}
+
+export const getStatusCodePhrase = (
+  code: number | undefined | null,
+  statusText: string
+) => {
+  if (!code) return statusText
+  return `${code} • ${getStatusCodeReasonPhrase(code, statusText)}`
+}
+
+export const getStatusAndCode = (status: string) => {
+  const statusAndCode = status.split(" • ")
+  return {
+    code: Number(statusAndCode[0]),
+    status: statusAndCode[1],
+  }
+}
+
+export const isValidStatusCode = (status: string) => {
+  const allPhrases = getFullStatusCodePhrase()
+
+  return allPhrases.includes(status)
+}

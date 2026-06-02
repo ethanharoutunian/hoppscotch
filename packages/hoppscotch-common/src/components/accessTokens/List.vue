@@ -88,7 +88,7 @@ import { useI18n } from "@composables/i18n"
 import { useColorMode } from "@composables/theming"
 import { computed } from "vue"
 
-import { shortDateTime } from "~/helpers/utils/date"
+import { shortDateTime } from "@hoppscotch/data"
 import { AccessToken } from "./index.vue"
 
 const colorMode = useColorMode()

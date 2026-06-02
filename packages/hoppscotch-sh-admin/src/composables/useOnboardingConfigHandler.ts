@@ -4,7 +4,7 @@ import { useToast } from './toast';
 import { auth } from '~/helpers/auth';
 import { InfraConfigEnum } from '~/helpers/backend/graphql';
 import { getLocalConfig, setLocalConfig } from '~/helpers/localpersistence';
-import { makeReadableKey } from '~/helpers/utils/readableKey';
+import { makeReadableKey } from '@hoppscotch/data';
 
 export type OAuthProvider = 'GOOGLE' | 'GITHUB' | 'MICROSOFT';
 export type EnabledConfig = OAuthProvider | 'OAUTH' | 'MAILER' | 'EMAIL';

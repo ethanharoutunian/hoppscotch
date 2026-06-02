@@ -143,7 +143,7 @@ import { refAutoReset, useVModel } from "@vueuse/core"
 import { clone } from "lodash-es"
 import { useI18n } from "@composables/i18n"
 import { useToast } from "~/composables/toast"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { useService } from "dioc/vue"
 
 import {

@@ -6,15 +6,15 @@
  * @returns A human-readable version of the string
  */
 export const makeReadableKey = (string: string, capitalizeAll?: boolean) => {
-  if (!string) return '';
-  const val = string.replace(/_/g, ' ').toLocaleLowerCase();
+  if (!string) return ""
+  const val = string.replace(/_/g, " ").toLocaleLowerCase()
 
   if (capitalizeAll) {
     return val
-      .split(' ')
+      .split(" ")
       .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-      .join(' ');
+      .join(" ")
   }
 
-  return String(val).charAt(0).toUpperCase() + String(val).slice(1);
-};
+  return String(val).charAt(0).toUpperCase() + String(val).slice(1)
+}

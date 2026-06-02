@@ -57,7 +57,7 @@
 <script setup lang="ts">
 import { computed, ref } from "vue"
 import { GQLHistoryEntry } from "~/newstore/history"
-import { shortDateTime } from "~/helpers/utils/date"
+import { shortDateTime } from "@hoppscotch/data"
 
 import IconStar from "~icons/lucide/star"
 import IconStarOff from "~icons/hopp/star-off"

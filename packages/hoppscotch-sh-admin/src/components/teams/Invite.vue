@@ -214,7 +214,7 @@ import { computed, ref } from 'vue';
 import { useI18n } from '~/composables/i18n';
 import { useToast } from '~/composables/toast';
 import { usePagedQuery } from '~/composables/usePagedQuery';
-import { Email, EmailCodec } from '~/helpers/Email';
+import { Email, EmailCodec } from '@hoppscotch/data';
 import IconCircle from '~icons/lucide/circle';
 import IconCircleDot from '~icons/lucide/circle-dot';
 import IconPlus from '~icons/lucide/plus';
