@@ -31,7 +31,7 @@
 import IconCopy from "~icons/lucide/copy"
 import IconCheck from "~icons/lucide/check"
 import { refAutoReset } from "@vueuse/core"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { useI18n } from "@composables/i18n"
 import { useToast } from "@composables/toast"
 import type { HoppRESTResponseHeader } from "~/helpers/types/HoppRESTResponse"

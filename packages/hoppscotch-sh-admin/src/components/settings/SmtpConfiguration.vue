@@ -107,7 +107,7 @@ import { useVModel } from '@vueuse/core';
 import { computed, reactive, watch } from 'vue';
 import { useI18n } from '~/composables/i18n';
 import { hasInputValidationFailed, ServerConfigs } from '~/helpers/configs';
-import { makeReadableKey } from '~/helpers/utils/readableKey';
+import { makeReadableKey } from '@hoppscotch/data';
 import IconEye from '~icons/lucide/eye';
 import IconEyeOff from '~icons/lucide/eye-off';
 import IconHelpCircle from '~icons/lucide/help-circle';

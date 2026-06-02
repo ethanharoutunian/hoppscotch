@@ -59,7 +59,7 @@ import {
   RevokeTeamInvitationDocument,
   TeamInfoQuery,
 } from '~/helpers/backend/graphql';
-import { copyToClipboard } from '~/helpers/utils/clipboard';
+import { copyToClipboard } from '@hoppscotch/data';
 import IconCopy from '~icons/lucide/copy';
 import IconTrash from '~icons/lucide/trash';
 

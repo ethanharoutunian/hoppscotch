@@ -141,7 +141,7 @@ import { useRouter } from 'vue-router';
 import { useI18n } from '~/composables/i18n';
 import { useToast } from '~/composables/toast';
 import { usePagedQuery } from '~/composables/usePagedQuery';
-import { copyToClipboard } from '~/helpers/utils/clipboard';
+import { copyToClipboard } from '@hoppscotch/data';
 import IconTrash from '~icons/lucide/trash';
 import {
   InvitedUsersDocument,

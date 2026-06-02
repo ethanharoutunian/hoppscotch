@@ -17,6 +17,7 @@
     "@fontsource-variable/material-symbols-rounded": "5.2.24",
     "@fontsource-variable/roboto-mono": "5.2.8",
     "@graphql-typed-document-node/core": "3.2.0",
+    "@hoppscotch/data": "workspace:^",
     "@hoppscotch/ui": "0.2.5",
     "@hoppscotch/vue-toasted": "0.1.0",
     "@intlify/unplugin-vue-i18n": "6.0.8",

@@ -46,7 +46,7 @@ import IconFacebook from "~icons/brands/facebook"
 import IconReddit from "~icons/brands/reddit"
 import IconLinkedIn from "~icons/brands/linkedin"
 import { refAutoReset } from "@vueuse/core"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { useI18n } from "@composables/i18n"
 import { useToast } from "@composables/toast"
 

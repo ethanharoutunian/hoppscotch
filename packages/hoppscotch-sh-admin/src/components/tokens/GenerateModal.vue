@@ -125,8 +125,8 @@ import { VNodeRef, computed, ref } from 'vue';
 import { useI18n } from '~/composables/i18n';
 import { useToast } from '~/composables/toast';
 
-import { copyToClipboard } from '~/helpers/utils/clipboard';
-import { shortDateTime } from '~/helpers/utils/date';
+import { copyToClipboard } from '@hoppscotch/data';
+import { shortDateTime } from '@hoppscotch/data';
 
 import IconCheck from '~icons/lucide/check';
 import IconCircle from '~icons/lucide/circle';

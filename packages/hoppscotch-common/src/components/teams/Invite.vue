@@ -411,7 +411,7 @@ import {
   CreateTeamInvitationErrors,
   revokeTeamInvitation,
 } from "../../helpers/backend/mutations/TeamInvitation"
-import { Email, EmailCodec } from "../../helpers/backend/types/Email"
+import { Email, EmailCodec } from "@hoppscotch/data"
 
 import { useI18n } from "@composables/i18n"
 import { useToast } from "@composables/toast"
@@ -419,7 +419,7 @@ import { useColorMode } from "~/composables/theming"
 
 import { refAutoReset } from "@vueuse/core"
 import { TippyComponent } from "vue-tippy"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 import { platform } from "~/platform"
 import IconAlertTriangle from "~icons/lucide/alert-triangle"
 import IconArrowLeft from "~icons/lucide/arrow-left"

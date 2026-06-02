@@ -303,7 +303,7 @@ import {
   createMockServer as createMockServerMutation,
   updateMockServer,
 } from "~/helpers/backend/mutations/MockServer"
-import { copyToClipboard as copyToClipboardHelper } from "~/helpers/utils/clipboard"
+import { copyToClipboard as copyToClipboardHelper } from "@hoppscotch/data"
 import { restCollections$ } from "~/newstore/collections"
 import {
   addMockServer,

@@ -19,7 +19,7 @@
 <script setup lang="ts">
 import { computed } from "vue"
 import findStatusGroup from "~/helpers/findStatusGroup"
-import { shortDateTime } from "~/helpers/utils/date"
+import { shortDateTime } from "@hoppscotch/data"
 import { RESTHistoryEntry } from "~/newstore/history"
 
 const props = defineProps<{

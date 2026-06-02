@@ -70,8 +70,8 @@ import {
   EnabledConfig,
   OAuthProvider,
 } from '~/composables/useOnboardingConfigHandler';
-import { copyToClipboard } from '~/helpers/utils/clipboard';
-import { makeReadableKey } from '~/helpers/utils/readableKey';
+import { copyToClipboard } from '@hoppscotch/data';
+import { makeReadableKey } from '@hoppscotch/data';
 import IconLucideCopy from '~icons/lucide/copy';
 
 const t = useI18n();

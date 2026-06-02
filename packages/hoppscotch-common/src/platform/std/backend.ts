@@ -5,7 +5,7 @@ import { BackendPlatformDef } from "~/platform/backend"
 import { HoppRESTRequest } from "@hoppscotch/data"
 import { runGQLQuery, runMutation } from "~/helpers/backend/GQLClient"
 
-import { Email } from "~/helpers/backend/types/Email"
+import { Email } from "@hoppscotch/data"
 import {
   AcceptTeamInvitationDocument,
   AcceptTeamInvitationMutation,

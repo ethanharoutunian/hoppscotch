@@ -32,7 +32,7 @@ import { useI18n } from "@composables/i18n"
 import { useToast } from "@composables/toast"
 import { refAutoReset } from "@vueuse/core"
 import { ref, watch } from "vue"
-import { copyToClipboard } from "~/helpers/utils/clipboard"
+import { copyToClipboard } from "@hoppscotch/data"
 
 import { platform } from "~/platform"
 import IconCheck from "~icons/lucide/check"

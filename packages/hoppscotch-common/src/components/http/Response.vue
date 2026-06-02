@@ -23,7 +23,7 @@ import { useVModel } from "@vueuse/core"
 import { computed, ref } from "vue"
 import { HoppRequestDocument } from "~/helpers/rest/document"
 import { useResponseBody } from "@composables/lens-actions"
-import { getStatusCodeReasonPhrase } from "~/helpers/utils/statusCodes"
+import { getStatusCodeReasonPhrase } from "@hoppscotch/data"
 import {
   HoppRESTRequestResponse,
   HoppRESTResponseOriginalRequest,

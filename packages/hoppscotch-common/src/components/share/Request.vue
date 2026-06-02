@@ -112,7 +112,7 @@ import IconArrowUpRight from "~icons/lucide/arrow-up-right-square"
 import IconMoreVertical from "~icons/lucide/more-vertical"
 import IconCustomize from "~icons/lucide/settings-2"
 import IconTrash2 from "~icons/lucide/trash-2"
-import { shortDateTime } from "~/helpers/utils/date"
+import { shortDateTime } from "@hoppscotch/data"
 
 const t = useI18n()
 
