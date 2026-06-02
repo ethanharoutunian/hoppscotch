@@ -140,6 +140,7 @@ async function getInitialUserDetails(): Promise<
     }
     return { error: "auth/cookies_not_found" }
   } catch (error) {
+    console.error("Failed to get initial user:", error)
     return { error: "auth/cookies_not_found" }
   }
 }
@@ -258,6 +259,7 @@ async function refreshToken() {
 
     return isSuccessful
   } catch (err) {
+    console.error("Failed to refresh auth token:", err)
     return false
   }
 }

@@ -193,7 +193,10 @@ onMounted(() => {
       selectedOperation.value = ast.definitions[0] as OperationDefinitionNode
       return
     }
-  } catch (error) {}
+  } catch (error) {
+    // Invalid GQL syntax at mount time is expected when the editor is empty or has a draft
+    console.warn("Failed to parse initial GraphQL query:", error)
+  }
 })
 
 const cmQueryEditor = useCodemirror(

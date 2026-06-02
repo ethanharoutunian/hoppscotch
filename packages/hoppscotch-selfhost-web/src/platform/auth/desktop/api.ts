@@ -30,7 +30,8 @@ export const getAllowedAuthProviders = async () => {
     }
 
     return E.right(parseResult.data.providers)
-  } catch (_) {
+  } catch (error) {
+    console.error("Failed to fetch allowed auth providers:", error)
     return E.left("SOMETHING_WENT_WRONG")
   }
 }

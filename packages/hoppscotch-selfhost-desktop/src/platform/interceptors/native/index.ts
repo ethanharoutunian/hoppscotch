@@ -102,8 +102,7 @@ export const preProcessRequest = (
 
       reqClone.url = url.toString()
     } catch (e) {
-      // making this a non-empty block, so we can make the linter happy.
-      // we should probably use, allowEmptyCatch, or take the time to do something with the caught errors :)
+      console.error("Failed to inject URLSearchParams into request URL:", e)
     }
 
     reqClone.params = {}
@@ -297,7 +296,9 @@ export class NativeInterceptorService extends Service implements Interceptor {
       try {
         const proxyInfo = JSON.parse(persistedProxyInfo)
         this.proxyInfo.value = proxyInfo
-      } catch (e) {}
+      } catch (e) {
+        console.error("Failed to parse persisted proxy info:", e)
+      }
     }
 
     watch(this.validateCerts, () => {
