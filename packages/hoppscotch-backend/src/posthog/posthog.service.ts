@@ -9,7 +9,6 @@ import { throwErr } from 'src/utils';
 @Injectable()
 export class PostHogService {
   private postHogClient: PostHog;
-  private POSTHOG_API_KEY = 'phc_9CipPajQC22mSkk2wxe2TXsUA0Ysyupe8dt5KQQELqx';
 
   constructor(
     private readonly configService: ConfigService,
@@ -18,8 +17,15 @@ export class PostHogService {
 
   async onModuleInit() {
     if (this.configService.get('INFRA.ALLOW_ANALYTICS_COLLECTION') === 'true') {
+      const apiKey = this.configService.get<string>('INFRA.POSTHOG_API_KEY');
+      if (!apiKey) {
+        console.warn(
+          'PostHog analytics collection is enabled but POSTHOG_API_KEY is not set',
+        );
+        return;
+      }
       console.log('Initializing PostHog');
-      this.postHogClient = new PostHog(this.POSTHOG_API_KEY, {
+      this.postHogClient = new PostHog(apiKey, {
         host: 'https://eu.posthog.com',
       });
     }

@@ -111,6 +111,7 @@ export class InfraResolver {
   @ResolveField(() => [InvitedUser], {
     description: 'Returns a list of all the invited users',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async invitedUsers(
     @Args() args: OffsetPaginationArgs,
   ): Promise<InvitedUser[]> {
@@ -121,6 +122,7 @@ export class InfraResolver {
   @ResolveField(() => [Team], {
     description: 'Returns a list of all the teams in the infra',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async allTeams(@Args() args: PaginationArgs): Promise<Team[]> {
     const teams = await this.adminService.fetchAllTeams(args.cursor, args.take);
     return teams;
@@ -129,6 +131,7 @@ export class InfraResolver {
   @ResolveField(() => Team, {
     description: 'Returns a team info by ID when requested by Admin',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async teamInfo(
     @Args({
       name: 'teamID',
@@ -145,6 +148,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return count of all the members in a team',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async membersCountInTeam(
     @Args({
       name: 'teamID',
@@ -161,6 +165,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return count of all the stored collections in a team',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async collectionCountInTeam(
     @Args({
       name: 'teamID',
@@ -176,6 +181,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return count of all the stored requests in a team',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async requestCountInTeam(
     @Args({
       name: 'teamID',
@@ -191,6 +197,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return count of all the stored environments in a team',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async environmentCountInTeam(
     @Args({
       name: 'teamID',
@@ -206,6 +213,7 @@ export class InfraResolver {
   @ResolveField(() => [TeamInvitation], {
     description: 'Return all the pending invitations in a team',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async pendingInvitationCountInTeam(
     @Args({
       name: 'teamID',
@@ -222,6 +230,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return total number of Users in organization',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async usersCount() {
     return this.adminService.getUsersCount();
   }
@@ -229,6 +238,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return total number of Teams in organization',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async teamsCount() {
     return this.adminService.getTeamsCount();
   }
@@ -236,6 +246,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return total number of Team Collections in organization',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async teamCollectionsCount() {
     return this.adminService.getTeamCollectionsCount();
   }
@@ -243,6 +254,7 @@ export class InfraResolver {
   @ResolveField(() => Number, {
     description: 'Return total number of Team Requests in organization',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async teamRequestsCount() {
     return this.adminService.getTeamRequestsCount();
   }
@@ -250,6 +262,7 @@ export class InfraResolver {
   @ResolveField(() => [ShortcodeWithUserEmail], {
     description: 'Returns a list of all the shortcodes in the infra',
   })
+  @UseGuards(GqlAuthGuard, GqlAdminGuard)
   async allShortcodes(
     @Args() args: PaginationArgs,
     @Args({
